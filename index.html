@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khmer Movies Mobile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">▶</div>
+        <div class="brand-text"><span>KHMER</span> <strong>MOVIES</strong></div>
+      </div>
+      <div class="top-icons">
+        <button class="icon-btn" aria-label="search">⌕</button>
+        <button class="icon-btn" aria-label="menu">☰</button>
+      </div>
+    </header>
+
+    <main class="content">
+      <nav class="breadcrumb">ទំព័រដើម &nbsp;›&nbsp; ប្រភេទ &nbsp;›&nbsp; ភាពយន្តថ្មី</nav>
+
+      <section class="player-card">
+        <div class="player-screen">
+          <img src="assets/hero-poster.svg" alt="Movie cover" class="hero-image" />
+          <div class="player-overlay"></div>
+
+          <div class="ad-overlay" id="videoAd">
+            <div class="ad-box">
+              <div class="ad-badge">Ads by <strong>ADSTERRA</strong></div>
+              <p>ដាក់ script ពាណិជ្ជកម្មរបស់អ្នកនៅទីនេះ</p>
+              <button id="closeAdBtn" class="cta-btn" disabled>Ad will close in <span id="adCountdown">7</span>s</button>
+            </div>
+          </div>
+
+          <div class="player-controls">
+            <div class="left-controls">
+              <button class="mini-btn">❚❚</button>
+              <button class="mini-btn">↺10</button>
+              <span>12:35 / 45:10</span>
+            </div>
+            <div class="progress-bar"><span></span></div>
+            <div class="right-controls">
+              <button class="mini-btn">⚙</button>
+              <button class="mini-btn">⤢</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-meta">
+          <div class="title-row">
+            <h1>ភូមិស្នេហ៍...ភាគ១</h1>
+            <span class="pill">HD</span>
+          </div>
+          <div class="meta-row">
+            <span>⭐ 8.6</span>
+            <span>📅 2026</span>
+            <span>⏱ 45 នាទី</span>
+            <span>🎬 បែបកំប្លែង/ស្នេហា</span>
+          </div>
+          <div class="actions">
+            <button>♡ ចូលចិត្ត</button>
+            <button>＋ បន្ថែមបញ្ជី</button>
+            <button>⇪ ចែករំលែក</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="episode-section">
+        <div class="section-header">
+          <h2>ភាគ</h2>
+          <button class="ghost-btn">ប្ដូរភាគ ↻</button>
+        </div>
+        <div class="episodes">
+          <button class="episode active">1</button>
+          <button class="episode">2</button>
+          <button class="episode">3</button>
+          <button class="episode">4</button>
+          <button class="episode">5</button>
+          <button class="episode">6</button>
+          <button class="episode">7</button>
+          <button class="episode">…</button>
+          <button class="episode">20</button>
+        </div>
+      </section>
+
+      <section class="banner-ad">
+        <div class="ad-left">
+          <div class="ad-logo">A</div>
+          <div>
+            <strong>Adsterra Banner Zone</strong>
+            <p>ប្ដូរទីតាំងនេះដោយ script banner ពិតរបស់អ្នក</p>
+          </div>
+        </div>
+        <button class="orange-btn">Monetize</button>
+      </section>
+
+      <section class="related-section">
+        <div class="section-header">
+          <h2>រឿងពេញនិយមផ្សេងទៀត</h2>
+          <a href="#">មើលទាំងអស់ ›</a>
+        </div>
+        <div class="card-row">
+          <article class="movie-card">
+            <img src="assets/card-1.svg" alt="Movie 1" />
+            <h3>ចាំបេះដូង</h3>
+          </article>
+          <article class="movie-card">
+            <img src="assets/card-2.svg" alt="Movie 2" />
+            <h3>ស្នេហ៍ក្នុងសុបិន</h3>
+          </article>
+          <article class="movie-card">
+            <img src="assets/card-3.svg" alt="Movie 3" />
+            <h3>ក្បត់ស្នេហា</h3>
+          </article>
+          <article class="movie-card">
+            <img src="assets/card-4.svg" alt="Movie 4" />
+            <h3>មន្តស្នេហា</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="setup-section">
+        <h2>កន្លែងដាក់ Link វីដេអូ / iframe</h2>
+        <div class="code-card">
+          <p>បើអ្នកចង់ប្ដូរវីដេអូ ឬ embed link សូមកែផ្នែក <code>.player-screen</code> នៅក្នុង <code>index.html</code></p>
+<pre>&lt;!-- Example --&gt;
+&lt;iframe src="YOUR_VIDEO_OR_WEBSITE_LINK" allowfullscreen&gt;&lt;/iframe&gt;</pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bottom-nav">
+      <a class="nav-item active" href="#">⌂<span>ទំព័រដើម</span></a>
+      <a class="nav-item" href="#">▦<span>ប្រភេទ</span></a>
+      <a class="nav-item" href="#">♛<span>VIP</span></a>
+      <a class="nav-item" href="#">◷<span>ប្រវត្តិ</span></a>
+      <a class="nav-item" href="#">☺<span>គណនី</span></a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
